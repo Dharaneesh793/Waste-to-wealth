@@ -44,10 +44,8 @@
 - Measure output voltage/current using a multimeter and light a small LED.
 - Add a recirculating mini-pump option for closed-loop demonstrations.
 
-## Prototype Photos
-![Waste to Wealth Prototype](./prototype.jpg)
-
-![Waste to Wealth Prototype Close-up](./prototype-closeup.jpg)
+## Prototype Photo
+![Waste to Wealth Prototype](./prototype-closeup.jpg)
 
 ## Project Report
 Read the full project report in [`REPORT.md`](./REPORT.md).

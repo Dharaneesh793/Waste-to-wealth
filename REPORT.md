@@ -87,9 +87,8 @@ Everyday plastic waste (bottles, caps, containers), packaging cardboard, and sma
 
 ---
 
-## 7. Prototype Images
-- **Full Setup with Display Board:** [`prototype.jpg`](./prototype.jpg)
-- **Close-up View of Wheel, Motor & Reservoir:** [`prototype-closeup.jpg`](./prototype-closeup.jpg)
+## 7. Prototype Image
+- **Prototype View (Wheel, Motor & Reservoir):** [`prototype-closeup.jpg`](./prototype-closeup.jpg)
 
 ---
 
