@@ -49,5 +49,8 @@
 
 ![Waste to Wealth Prototype Close-up](./prototype-closeup.jpg)
 
+## Project Report
+Read the full project report in [`REPORT.md`](./REPORT.md).
+
 ## Motto
 **Reduce Waste. Create Value.**
