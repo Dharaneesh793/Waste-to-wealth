@@ -1,11 +1,18 @@
 # Project Report: Waste to Wealth — Water-Powered Reuse Prototype
 
-**Student Name:** `[Enter Your Name]`  
-**Register / Roll Number:** `[Enter Register Number]`  
-**Department / Year:** `[Enter Department & Year]`  
-**Institution:** `[Enter College Name]`  
-**Date:** December 2026  
+**Institution:** KPR Institute of Engineering and Technology  
+**Department:** Information Technology (IT)  
+**Date:** September 8, 2026  
 **Repository:** https://github.com/Dharaneesh793/Waste-to-wealth  
+
+### Team Members
+| S. No. | Name | Register Number |
+| :---: | --- | --- |
+| 1 | Hariharan | 26IT055 |
+| 2 | Dharaneesh | 26IT033 |
+| 3 | Deepan Raj | 26IT028 |
+| 4 | Sasheik | 26IT147 |
+| 5 | Nivas | 26IT109 |
 
 ---
 
